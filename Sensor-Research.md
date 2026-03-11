@@ -3,7 +3,9 @@ For this project, we are tracking finger movement to a reasonable extent. This m
 
 # What sensors might work well?
 ## IMU Sensors
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/ef804dd8-ea60-4e25-b18d-ae0edcf3696a" />
 
+An Inertial measurement unit(IMU) is a solid-state tracker that relies on Micro-electrical-mechanical systems(MEMS) to measure motion. Since they have no moving parts, they are durable and rugged and can often be found in modern devices such as smartphones, drones, and other aircraft. Most IMUs use a combination of gyroscopes(angular velocity), accelerometers(linear acceleration), and magnetometers(Heading), giving the absolute position based on the trackers movement. 
 ## Flex Sensors
 
 ## Potentiometers
