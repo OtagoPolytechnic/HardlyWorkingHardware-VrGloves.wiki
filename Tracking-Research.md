@@ -1,4 +1,14 @@
-# Controller-Based Tracking
+# What are we tracking?
+
+
+***
+
+# Tracker-Based Tracking
+
+## Vive Trackers
+
+## Tundra Trackers
+
 
 ***
 
@@ -6,5 +16,8 @@
 
 ***
 
-# Tracker-Based Tracking
+# Controller-Based Tracking
 
+***
+
+# FluxPose
