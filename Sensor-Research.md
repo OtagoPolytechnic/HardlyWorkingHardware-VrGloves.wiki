@@ -7,7 +7,12 @@ The sensors will be required to be accurate, light, and have a small enough foot
 <img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/ef804dd8-ea60-4e25-b18d-ae0edcf3696a" /> <img width="850" height="298" alt="image" src="https://github.com/user-attachments/assets/5130f01c-b212-408f-990c-8e77728ac479" />
 
 
-An Inertial measurement unit(IMU) is a solid-state tracker that relies on Micro-electrical-mechanical systems(MEMS) to measure motion. Since they have no moving parts, they are durable and rugged and can often be found in modern devices such as smartphones, drones, and other aircraft. Most IMUs use a combination of gyroscopes(angular velocity), accelerometers(linear acceleration), and magnetometers(Heading), giving the absolute position based on the trackers movement. 
+An Inertial measurement unit(IMU) is a solid-state tracker that relies on Micro-electrical-mechanical systems(MEMS) to measure motion. Since they have no moving parts, they are durable and rugged and can often be found in modern devices such as smartphones, drones, and other aircraft. Most IMUs use a combination of gyroscopes(angular velocity), accelerometers(linear acceleration), and magnetometers(Heading), giving the absolute position based on the tracker's movement. 
+
+One of these on the nail side of each finger will allow us to get the position of the finger tips and calculate the position of the medial and proximal phalanges. By themselves, each finger will have not only its curl and splay measured, but also smaller movements such as rotation, which can give more feedback. Rotational information is not very important when just playing VR but can be useful when handling objects outside of VR.
+
+The downside of using these sensors will be calibration. Since these trackers can only track themselves, they will need to be anchored inside of SteamVR. To do this, we need software that can read positional data from each IMU in a variety of hand poses and attach them to a SteamVR native tracker. After completing this, the trackers will then start to move away from that position due to tiny inaccuracies in data collection, making them drift over time. this means they may need recalibration over the time of a play session.
 ## Flex Sensors
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/2a3283f3-b7fb-4dd6-8393-043181d9e07e" />
 
 ## Potentiometers
