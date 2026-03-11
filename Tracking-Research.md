@@ -1,4 +1,4 @@
-# Headset Controller-Based Tracking
+# Controller-Based Tracking
 
 ***
 
@@ -6,5 +6,5 @@
 
 ***
 
-# Steam Tracker Based Tracking
+# Tracker-Based Tracking
 
