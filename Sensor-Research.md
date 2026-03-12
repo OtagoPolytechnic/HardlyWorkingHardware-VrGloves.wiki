@@ -15,4 +15,8 @@ The downside of using these sensors will be calibration. Since these trackers ca
 ## Flex Sensors
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/2a3283f3-b7fb-4dd6-8393-043181d9e07e" />
 
+A flex sensor is a thin, flexible resistive component that changes resistance based on the amount it is bent, with higher angles producing higher resistance. when bent the conductive ink moves apart making it harder to pass through the sensor.
+
+Two of these can be mounted on the back of the finger from the Metacarpal to the proximal phalange and from the proximal to the medial phalange. this will allow it to get relevant single axis movement 
+
 ## Potentiometers
