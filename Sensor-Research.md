@@ -19,6 +19,6 @@ A flex sensor is a thin, flexible resistive component that changes resistance wi
 
 Two of these can be mounted on the back of the finger from the Metacarpal to the proximal phalange and from the proximal to the medial phalange. This will allow it to get relevant single-axis movement, with the least amount of mounting required, leaving the fingertips available for real-world interactions such as using a phone, keyboard, or waterbottle.
 
-This sensor does not work well for fluid full finger movement and may be subject to errors when it comes to finger splay, twisting the sensors.
+This sensor does not work well for fluid full finger movement and may be subject to errors when it comes to finger splay and twisting the sensors. They will also need to be calibrated to get better tracking data for each sensor. 
 
 ## Potentiometers
