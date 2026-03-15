@@ -23,7 +23,7 @@ Two of these can be mounted on the back of the finger from the Metacarpal to the
 This sensor does not work well for fluid full finger movement and may be subject to errors when it comes to finger splay and twisting the sensors. They will also need to be calibrated to get better tracking data for each sensor. 
 
 ### Velostat
-<img width="577" height="433" alt="image" src="https://github.com/user-attachments/assets/91e8ab73-9d36-49b2-9039-a4e3ce2415b2" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/91e8ab73-9d36-49b2-9039-a4e3ce2415b2" />
 <img width="260" height="194" alt="image" src="https://github.com/user-attachments/assets/335ccb92-dab6-4264-ae0f-8fef299ff029" />
 
 Velostat is a thin film with conductive carbon atoms distrubuted though out its structure. The carbon atoms make the velostat mildly conductive but when pressure is applied, those atoms are packed tightly together, making it easier for electricity to transfer from one side to the other. This means there is a measurable difference in resistance that can be used to determine if the velostat is bent and to what degree. Although these makeshift sensors aren't as accurate as factory-made sensors, nor are they linear, what they are is inexpensive. One sheet of velostat costs the same as a singular flex sensor, while also being more customizable, with sensors being whatever shape or size needed.
