@@ -21,6 +21,8 @@ Two of these can be mounted on the back of the finger from the Metacarpal to the
 
 This sensor does not work well for fluid full finger movement and may be subject to errors when it comes to finger splay and twisting the sensors. They will also need to be calibrated to get better tracking data for each sensor. 
 
-
+### Velostat
+<img width="577" height="433" alt="image" src="https://github.com/user-attachments/assets/91e8ab73-9d36-49b2-9039-a4e3ce2415b2" />
+<img width="260" height="194" alt="image" src="https://github.com/user-attachments/assets/335ccb92-dab6-4264-ae0f-8fef299ff029" />
 
 ## Potentiometers
