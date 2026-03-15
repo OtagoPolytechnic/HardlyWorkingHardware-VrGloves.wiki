@@ -14,7 +14,7 @@ One of these on the nail side of each finger will allow us to get the position o
 
 The downside of using these sensors will be calibration. Since these trackers can only track themselves, they will need to be anchored inside of SteamVR. To do this, we need software that can read positional data from each IMU in a variety of hand poses and attach them to a SteamVR native tracker. After completing this, the trackers will then start to move away from that position due to tiny inaccuracies in data collection, making them drift over time. This means they may need recalibration over the time of a play session.
 ## Flex Sensors
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/2a3283f3-b7fb-4dd6-8393-043181d9e07e" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/2a3283f3-b7fb-4dd6-8393-043181d9e07e" />
 
 A flex sensor is a thin, flexible resistive component that changes resistance with the amount of bending, with greater angles producing higher resistance. when bent the conductive ink moves apart, making it harder to pass through the sensor.
 
