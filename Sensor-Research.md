@@ -21,4 +21,6 @@ Two of these can be mounted on the back of the finger from the Metacarpal to the
 
 This sensor does not work well for fluid full finger movement and may be subject to errors when it comes to finger splay and twisting the sensors. They will also need to be calibrated to get better tracking data for each sensor. 
 
+
+
 ## Potentiometers
