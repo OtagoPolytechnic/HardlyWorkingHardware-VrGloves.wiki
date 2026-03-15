@@ -4,7 +4,7 @@ For this project, we are tracking finger movement to a reasonable extent. This m
 # What sensors might work well?
 The sensors will need to be accurate, lightweight, and have a small enough footprint to be mounted on the backs of the fingers without getting in the way of natural movement.
 ## IMU Sensors
-<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/ef804dd8-ea60-4e25-b18d-ae0edcf3696a" />
+<img width="259" height="200" alt="image" src="https://github.com/user-attachments/assets/ef804dd8-ea60-4e25-b18d-ae0edcf3696a" />
 <img width="625" height="200" alt="image" src="https://github.com/user-attachments/assets/5130f01c-b212-408f-990c-8e77728ac479" />
 
 
@@ -24,11 +24,11 @@ This sensor does not work well for fluid full finger movement and may be subject
 
 ### Velostat
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/91e8ab73-9d36-49b2-9039-a4e3ce2415b2" />
-<img width="260" height="194" alt="image" src="https://github.com/user-attachments/assets/335ccb92-dab6-4264-ae0f-8fef299ff029" />
+<img width="260" height="200" alt="image" src="https://github.com/user-attachments/assets/335ccb92-dab6-4264-ae0f-8fef299ff029" />
 
 Velostat is a thin film with conductive carbon atoms distrubuted though out its structure. The carbon atoms make the velostat mildly conductive but when pressure is applied, those atoms are packed tightly together, making it easier for electricity to transfer from one side to the other. This means there is a measurable difference in resistance that can be used to determine if the velostat is bent and to what degree. Although these makeshift sensors aren't as accurate as factory-made sensors, nor are they linear, what they are is inexpensive. One sheet of velostat costs the same as a singular flex sensor, while also being more customizable, with sensors being whatever shape or size needed.
 
 ## Potentiometers
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/921e5889-4b29-4dd0-8ef1-5b9c25801b30" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/921e5889-4b29-4dd0-8ef1-5b9c25801b30" />
 
 Potentiometers are variable resistors used to measure rotational or linear forces. Potentiometers tend to be used in analog controls, such as rotatable knobs or sliders. They can also be spring-loaded, allowing them to return to their original position. These qualities could allow these sensors to measure all the movements of the hand with the right placement. The problem with potentiometers, especially spring-loaded ones, is that they have a large footprint. This means using large amounts of these can increase bulk, making the gloves more cumbersome and limiting movement.
