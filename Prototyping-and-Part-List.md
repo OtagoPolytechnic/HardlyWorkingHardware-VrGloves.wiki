@@ -4,7 +4,7 @@
 |[Copper Foil Tape](https://www.jaycar.co.nz/adhesive-copper-tape-5mm-x-10m/p/NM2870?gad_source=1&gad_campaignid=23022874718&gbraid=0AAAAAD0dvLYvV-phwl2Ii9kGVKeSJoivM&gclid=Cj0KCQjw9-PNBhDfARIsABHN6-284WmKuZvC7lMPkOovHpsejQE_AVarOT9zAoYpuzykitEwqXPwQxgaAnBcEALw_wcB)|1|$12.90|
 |[2.2 Inch Bend Sensor](https://www.sparkfun.com/flex-sensor-2-2.html)|10|$12.50|
 |[Magnetic Sensor](https://www.electromaker.io/shop/product/as5600-magnetic-sensor-12-bit?srsltid=AfmBOop5r9Jm7cWfsuCC3Y-bc-rif8zFZM9_dAK_yPekAMM4EUt1JtIFdKg)|5|$3.09|
-|[Magnet](https://amfmagnets.co.nz/products/neodymium-disc-magnet-4mmx1mm-n45-gold?variant=46281542533271&country=NZ&currency=NZD)|10|$0.55|
+|[Magnet](https://amfmagnets.co.nz/products/neodymium-disc-magnet-4mmx1mm-n45-gold?variant=46281542533271&country=NZ&currency=NZD)|5|$0.55|
 |[Potentiometer](https://www.digikey.co.nz/en/products/detail/bourns-inc/PTV111-3415A-B103/3780839)|5|$2.55|
 |[Double-sided Screw](https://www.amazon.com.au/SmallRig-Double-Head-Stud-Microphone/dp/B007LTH1X2?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&shipTo=NZ&language=en_AU&smid=A3D9B4IMC5868E)|1|$13.75|
 |[Threaded-insert Kit](https://www.amazon.com.au/Mardatt-Different-Threaded-Embedment-Assortment/dp/B08ZJ6HNGK?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&shipTo=NZ&language=en_AU&smid=A2TXUY3JV3TO2A)|1|$32.63|
