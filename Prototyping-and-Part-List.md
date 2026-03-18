@@ -8,7 +8,7 @@
 |[Potentiometer](https://www.digikey.co.nz/en/products/detail/bourns-inc/PTV111-3415A-B103/3780839)|5|$2.55|
 |[Double-sided Screw](https://www.amazon.com.au/SmallRig-Double-Head-Stud-Microphone/dp/B007LTH1X2?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&shipTo=NZ&language=en_AU&smid=A3D9B4IMC5868E)|1|$13.75|
 |[Threaded-insert Kit](https://www.amazon.com.au/Mardatt-Different-Threaded-Embedment-Assortment/dp/B08ZJ6HNGK?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&shipTo=NZ&language=en_AU&smid=A2TXUY3JV3TO2A)|1|$32.63|
-|[3xDev Board](https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-3PCS-p-5919.html)|1|30.55|
-|
+|[3xDev Board](https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-3PCS-p-5919.html)|1|$30.55|
+
 
 
