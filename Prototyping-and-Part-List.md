@@ -1,8 +1,9 @@
-|Component|Amount|Price|
+|Component|Amount|Price Per|
 |---|---|---|
 |[Velostat](https://www.adafruit.com/product/1361?srsltid=AfmBOopuCxgndmheErU7muPESh0Ee8YSjPmncsMNZJ5boV_7-1wTnJSo)|1|$8.2|
 |[Copper Foil Tape](https://www.jaycar.co.nz/adhesive-copper-tape-5mm-x-10m/p/NM2870?gad_source=1&gad_campaignid=23022874718&gbraid=0AAAAAD0dvLYvV-phwl2Ii9kGVKeSJoivM&gclid=Cj0KCQjw9-PNBhDfARIsABHN6-284WmKuZvC7lMPkOovHpsejQE_AVarOT9zAoYpuzykitEwqXPwQxgaAnBcEALw_wcB)|1|$12.90|
 |[2.2 Inch Bend Sensor](https://www.sparkfun.com/flex-sensor-2-2.html)|10|$12.50|
 |[Magnetic Sensor](https://www.electromaker.io/shop/product/as5600-magnetic-sensor-12-bit?srsltid=AfmBOop5r9Jm7cWfsuCC3Y-bc-rif8zFZM9_dAK_yPekAMM4EUt1JtIFdKg)|10|3.09|
 |[Magnet](https://amfmagnets.co.nz/products/neodymium-disc-magnet-4mmx1mm-n45-gold?variant=46281542533271&country=NZ&currency=NZD)|10|0.55|
+|[Potentiometers](https://www.digikey.co.nz/en/products/detail/bourns-inc/PTV111-3415A-B103/3780839)|5|$2.55|
 
