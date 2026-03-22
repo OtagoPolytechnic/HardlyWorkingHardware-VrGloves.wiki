@@ -4,7 +4,7 @@ I am trying to place a SteamVR-compatible tracking device on the hand to serve a
 ***
 
 # Lighthouse-Based Tracking
-<img width="240" height="158" alt="image" src="https://github.com/user-attachments/assets/361189d7-1b8d-4ecb-a03c-2f5ff71f2fee" />
+<img width="240" height="58" alt="image" src="https://github.com/user-attachments/assets/361189d7-1b8d-4ecb-a03c-2f5ff71f2fee" />
 
 Lighthouses use lasers to activate photodiodes on tracked devices, allowing these devices to triangulate the location of that device in the playspace based on the time the beam hits due to the motors in the lighthouse spinning at a consistent speed.
 
