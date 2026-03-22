@@ -16,7 +16,7 @@ Vive trackers have been the standard for full-body tracking for years, as Steam 
 These trackers don't offer many features beyond their main goal of sending positional data. What they do have in terms of features is the ability to transmit basic gestures through its rear pogo pins natively. This is limited only to haptic feedback, ground, grip, trigger, trackpad, and system button. This means power and data transmission will need to be added externally.
   
 ## Tundra Trackers
-<img width="577" height="433" alt="image" src="https://github.com/user-attachments/assets/07424dc3-3018-4205-9723-1c4dbbc03d10" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/07424dc3-3018-4205-9723-1c4dbbc03d10" />
 
 tundra
 ## Controller-Based Tracking
