@@ -1,12 +1,20 @@
 # What are we tracking?
-
+I am trying to place a SteamVR-compatible tracking device on the hand to serve as an anchor point for the rest of the sensors to be built around. Different trackers have their advantages, such as cost, size, weight, accessibility, accuracy, and transmission. Having this tracking data will allow us to infer the positions of other sensors based off callibration data.
 
 ***
 
 # Lighthouse-Based Tracking
+<img width="240" height="158" alt="image" src="https://github.com/user-attachments/assets/361189d7-1b8d-4ecb-a03c-2f5ff71f2fee" />
+
+Lighthouses use lasers to activate photodiodes on tracked devices, allowing these devices to triangulate the location of that device in the playspace based on the time the beam hits due to the motors in the lighthouse spinning at a consistent speed.
 
 ## Vive Trackers
+<img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/ce39a76a-e161-48ba-9591-bf96adad81c2" />
 
+Vive trackers have been the standard for full-body tracking for years, as Steam and HTC co-developed the technology. This position allowed them to have their first generation of trackers shipped to market alongside the Valve Index's basestations.
+
+These trackers don't offer many features beyond their main goal of sending positional data. What they do have in terms of features is the ability to transmit basic gestures through its rear pogo pins natively. This is limited only to haptic feedback, ground, grip, trigger, trackpad, and system button. This means power and data transmission will need to be added externally.
+  
 ## Tundra Trackers
 
 ## Controller-Based Tracking
