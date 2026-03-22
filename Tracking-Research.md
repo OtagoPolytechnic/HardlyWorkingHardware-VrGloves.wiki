@@ -4,12 +4,12 @@ I am trying to place a SteamVR-compatible tracking device on the hand to serve a
 ***
 
 # Lighthouse-Based Tracking
-<img width="240" height="58" alt="image" src="https://github.com/user-attachments/assets/361189d7-1b8d-4ecb-a03c-2f5ff71f2fee" />
+<img width="240" height="158" alt="image" src="https://github.com/user-attachments/assets/361189d7-1b8d-4ecb-a03c-2f5ff71f2fee" />
 
 Lighthouses use lasers to activate photodiodes on tracked devices, allowing these devices to triangulate the location of that device in the playspace based on the time the beam hits due to the motors in the lighthouse spinning at a consistent speed.
 
 ## Vive Trackers
-<img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/ce39a76a-e161-48ba-9591-bf96adad81c2" />
+<img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/ce39a76a-e161-48ba-9591-bf96adad81c2" />
 
 Vive trackers have been the standard for full-body tracking for years, as Steam and HTC co-developed the technology. This position allowed them to have their first generation of trackers shipped to market alongside the Valve Index's basestations.
 
