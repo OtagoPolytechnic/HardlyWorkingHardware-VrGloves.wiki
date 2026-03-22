@@ -18,7 +18,11 @@ These trackers don't offer many features beyond their main goal of sending posit
 ## Tundra Trackers
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/07424dc3-3018-4205-9723-1c4dbbc03d10" />
 
-tundra
+The tundra trackers are a smaller, lighter alternative to the Vive trackers, made from a Tundra Labs Kickstarter project.
+
+With the trackers being smaller than Vives obscurring problems can arise with the trackers' line of sight to the basestation. This problem doesn't affect the accuracy of the tracking, but instead the consistency in unoptimal play spaces. 
+
+Tundra trackers can transmit analog variables through the developer expansion board or custom alternatives. It can also support power output, allowing the components to be powered without any external medium. These qualities make this tracker the best in-class method for glove motion tracking.
 ## Controller-Based Tracking
 
 
