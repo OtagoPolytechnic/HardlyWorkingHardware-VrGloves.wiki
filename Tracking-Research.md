@@ -3,20 +3,19 @@
 
 ***
 
-# Tracker-Based Tracking
+# Lighthouse-Based Tracking
 
 ## Vive Trackers
 
 ## Tundra Trackers
+
+## Controller-Based Tracking
 
 
 ***
 
 # IMU-Based Tracking
 
-***
-
-# Controller-Based Tracking
 
 ***
 
