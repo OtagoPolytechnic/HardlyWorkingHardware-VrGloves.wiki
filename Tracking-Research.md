@@ -31,8 +31,13 @@ Controllers come in many shapes and sizes and are often packaged together with t
 ***
 
 # IMU-Based Tracking
-
+Inertial Measurement Units measure the angle and acceleration of the tracker instead of the absolute position within the playspace. This means the IMU would be required to be calibrated using a native SteamVR tracker to infer the absolute position of the IMU. They also have problems with drift, as small errors in their data can lead to the tracker moving away from their physical position. Since the IMU is only a singular component of a tracker, it can be customized to fit the desired purpose of the project, such as variable transmission, power output, and microcontroller integration.
 
 ***
 
 # FluxPose
+FluxPose is an upcoming, electromagnetic, full-body tracking system. Instead of using lighthouses or inertial data, these trackers use a magnetic field produced by the beacon tracker(FluxPoses hip tracker). The other trackers then measure their position in relation to that magnetic field and can find their position in relation to the beacon.
+
+FluxPose is still in development, but is currently having trouble working around metal objects such as table legs and bed springs. These incorrect readings are being worked on to mitigate the disturbance caused to the magnetic field. Another downside would be the requirement of using the beacon and headset tracker to track the gloves, even in games that don't benefit from full-body tracking.
+
+FluxPose is small, light, and currently said to support variable transmission, giving it the ideal features for this project
