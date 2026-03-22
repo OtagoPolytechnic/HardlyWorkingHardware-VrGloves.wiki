@@ -18,3 +18,6 @@ Spandex is a smooth, stretchy material allowing it to easily conform to rounded 
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/01cf7fd0-1464-4aee-8866-b22b22070162" />
 
 Also known as athletic compression mesh it is of a similar structure to stretch mesh but purpose-built for athletic wear. It strikes a balance between breathability and durability, made to hold its shape better than regular mesh.
+
+# Structural Materials
+Materials that can hold their shape
