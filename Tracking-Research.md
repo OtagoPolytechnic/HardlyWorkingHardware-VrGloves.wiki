@@ -24,7 +24,7 @@ With the trackers being smaller than Vives obscurring problems can arise with th
 
 Tundra trackers can transmit analog variables through the developer expansion board or custom alternatives. It can also support power output, allowing the components to be powered without any external medium. These qualities make this tracker the best in-class method for glove motion tracking.
 ## Controller-Based Tracking
-<img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/a590c233-3635-4986-a51b-de83a4da6ee2" />
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a590c233-3635-4986-a51b-de83a4da6ee2" />
 
 Controllers come in many shapes and sizes and are often packaged together with the head-mounted display. They offer a similar set of features to the Vive trackers but with a larger footprint. The upside of using a controller other than availability is its fallback controls.
 
