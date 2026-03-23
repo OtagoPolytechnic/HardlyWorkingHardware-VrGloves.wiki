@@ -1,6 +1,5 @@
-[Simple single joint bend sensor gloves](https://youtu.be/PCBvUHJH8Gw?si=HXnHquw8J70XzU2w)
-https://youtu.be/PCBvUHJH8Gw?si=HXnHquw8J70XzU2w
-https://www.youtube.com/watch?v=nXON9INI4Io
-https://youtu.be/4bQuWsQVgmk?si=NOjFkyl5BW55ioEK
-https://www.researchgate.net/figure/IMU-based-modular-hand-sensor-system-for-real-time-motion-tracking-of-the-fingertip_fig1_330221744
-[Velostate Sensor](https://youtu.be/zUN2ZYdYAUo?si=Uwn3f6yLR6mgKrkl)
+[Simple single joint bend sensor gloves](https://www.youtube.com/watch?v=PCBvUHJH8Gw)
+[Simple Velostat bend sensor](https://www.youtube.com/watch?v=nXON9INI4Io) 
+[Simple Velostat bend sensor](https://www.youtube.com/watch?v=zUN2ZYdYAUo)
+[Two joint bend sensor gloves with linear regression](https://www.youtube.com/watch?v=4bQuWsQVgmk)
+[IMU based gloves](https://www.researchgate.net/figure/IMU-based-modular-hand-sensor-system-for-real-time-motion-tracking-of-the-fingertip_fig1_330221744)
