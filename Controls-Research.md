@@ -13,5 +13,5 @@ Since there is no actual controller body, there will be no traditional way to mo
 
 ##Diver-X Contact Glove 2
 <img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/3765ca3e-d89b-40aa-be3f-a9c3762d69f5" />
-This glove features a control platform that rotates in and out
+This glove features a control platform that rotates in and out of the hand, allowing for unhindered controls while interacting with the virtual world.
 
