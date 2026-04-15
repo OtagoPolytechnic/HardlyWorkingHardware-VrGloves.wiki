@@ -15,3 +15,12 @@ Since there is no actual controller body, there will be no traditional way to mo
 <img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/3765ca3e-d89b-40aa-be3f-a9c3762d69f5" />
 This glove features a control platform that rotates in and out of the hand, allowing for unhindered controls while interacting with the virtual world.
 
+## Finger-mounted Controls
+<img width="768" height="540" alt="image" src="https://github.com/user-attachments/assets/196cc2bf-ecae-420c-b5ab-e6d967bb6cb7" />
+This glove features controls anchored to the index finger for basic functions, such as buttons and an analog stick.
+
+## Virtual / Gesture Controls
+
+Camera-based hand tracking and some gloves use gestures as inputs since the hand is tracked, regular controller-based hand movements can mimic controls such as joysticks, gripping, and trigger pulls. Conductive fabric can also be used to detect when two points are touching.
+https://youtu.be/5OSYiYDkOE8?si=vbwzCdQ6gD8gINRV&t=80
+
