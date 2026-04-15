@@ -32,6 +32,6 @@ Soft light padding, resistant to moisture while still allowing for breathability
 3D printing material used for is flexability. This material can be used in 3D modeling for rapid prototyping in areas of the glove that require high mobility but also require precise mounting. 
 
 ## PLA / PETG
-<img width="530" height="351" alt="image" src="https://github.com/user-attachments/assets/20e4f00b-19ab-4882-9b35-5e6b66189e6d" />
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/da518ea0-f0f1-4779-880c-6429d5fc91d3" />
 
 3D printing material used for rapid prototyping. Even though this material is not as strong as other rigid materials, it is readily available and can be used to make moderately precise 
