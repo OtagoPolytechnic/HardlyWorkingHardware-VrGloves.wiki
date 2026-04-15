@@ -21,3 +21,17 @@ Also known as athletic compression mesh it is of a similar structure to stretch 
 
 # Structural Materials
 Materials that can hold their shape
+
+## Neoprine
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/62623436-1ac8-4a60-8bff-69d262141d79" />
+
+Soft light padding, resistant to moisture while still allowing for breathability. It is commonly used for holes in swimsuits.
+
+## TPU
+<img width="530" height="351" alt="image" src="https://github.com/user-attachments/assets/fa25286e-3828-415d-94f2-c636094a4ed4" />
+3D printing material used for is flexability. This material can be used in 3D modeling for rapid prototyping in areas of the glove that require high mobility but also require precise mounting. 
+
+## PLA / PETG
+<img width="530" height="351" alt="image" src="https://github.com/user-attachments/assets/20e4f00b-19ab-4882-9b35-5e6b66189e6d" />
+
+3D printing material used for rapid prototyping. Even though this material is not as strong as other rigid materials, it is readily available and can be used to make moderately precise 
