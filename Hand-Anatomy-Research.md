@@ -11,7 +11,7 @@ There are many muscles that allow the precise movement of fingers. The muscles t
 
 The Southampton Hand Assessment Procedure(SHAP) was created on the analysis of grip patterns, from their frequency of use in day to day life. Therefore it is used as a reference to assess hand mobility. The result of the test is expressed as a percentage of optimum hand movement.
 
-SHAP tests six different types of grips which are tip, Lateral, Tripod, spherical, power, and extension. 
+SHAP tests six different types of grips which are tip, Lateral, Tripod, spherical, power, and extension, as well as many other miscellaneous activities of daily living.
 
 https://www.handsurgeonlondon.co.uk/hand-anatomy/
 
