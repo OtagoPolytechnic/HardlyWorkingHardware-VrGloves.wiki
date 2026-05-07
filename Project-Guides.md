@@ -4,3 +4,5 @@
 * [Two joint bend sensor gloves with linear regression](https://www.youtube.com/watch?v=4bQuWsQVgmk)
 * [IMU based gloves](https://www.researchgate.net/figure/IMU-based-modular-hand-sensor-system-for-real-time-motion-tracking-of-the-fingertip_fig1_330221744)
 * [IMU based glove with magnetic encoding](https://www.youtube.com/watch?v=6raRftH9yxM)
+* [Individual finger movements with EEG](https://pmc.ncbi.nlm.nih.gov/articles/PMC3885680/)
+* [Ring + watch EMG](https://arxiv.org/html/2510.04122v1)
