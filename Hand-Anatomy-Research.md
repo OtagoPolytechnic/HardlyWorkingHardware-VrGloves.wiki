@@ -6,6 +6,7 @@ The hand is made up of 29 bones. Nine dec-sized carpal bones at the wrist, five 
 
 There are many muscles that allow the precise movement of fingers. The muscles that are dedicated to bending the fingers are called flexors and those for straightening are called extensors. these muscle movements are the main thing we want to measure.
 
+https://www.handsurgeonlondon.co.uk/hand-anatomy/
 # Southampton Hand Assessment Procedure
 <img width="1166" height="736" alt="image" src="https://github.com/user-attachments/assets/83331099-c224-4a80-b3f4-681c6dd6c764" />
 
@@ -13,5 +14,7 @@ The Southampton Hand Assessment Procedure(SHAP) was created on the analysis of g
 
 SHAP tests six different types of grips which are tip, Lateral, Tripod, spherical, power, and extension, as well as many other miscellaneous activities of daily living.
 
-https://www.handsurgeonlondon.co.uk/hand-anatomy/
-
+https://shap.ecs.soton.ac.uk/files/[protocol.pdf](https://shap.ecs.soton.ac.uk/files/protocol.pdf)
+# Hand control constraints
+More than 30 muscles are essential for driving the hand to preform many dexterous tasks but peripheral and central constraints impact independent control of digits. Movement across the full range of splay can be limited by linkages from the extrinsic muscles.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3249034/
